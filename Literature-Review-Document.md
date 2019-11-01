@@ -9,6 +9,7 @@ Dec 1,2019
 
 
 **Abstract**
+
 It is a platform where people can see suitable environments and collective working areas that they are looking for in order to study. They can actively evaluate these environments thanks to the comments and scores given by people who have been to these environments or have been there at that moment, and can also talk to each other with this platform.It will be available for only students. They must enter their education information like their university,department,and class.Additionally,students can study together the same courses if they want.Thus,more effective studying environment is can be created.
 
 
@@ -23,6 +24,7 @@ It is a platform where people can see suitable environments and collective worki
 
 
 **# 1.Introduction**
+
 To decide this project idea,it must be more efficient and find out sense of work  for university students. From the moment students start university, they can meet and socialize with new people and at the same time we aim to find suitable working environment and suitable study places where they can work
 This application also provides a chat environment that allows students to communicate with each other interactively. Thanks to this environment, they can talk to each other, determine where they will work together, make comments and ratings about these places and make other users who use the application have an idea. When designing this mobile application, it is aimed that the application will work on all operating systems. So this application will be cross-platform. As a result, the main target is that students do not need to be in the same school or get to know each other when they talk or exchange ideas.
 
@@ -32,13 +34,16 @@ This application also provides a chat environment that allows students to commun
 
 
 **# 2.CrossPlatform and Xamarin**
+
 Cross-platform development is the ability to build and deliver apps that can run across multiple device platforms, such as iOS, Android, and the Universal Windows Platform. Beyond mobile, it is the process of creating software, applications, or services that can run on more than one platform or operating system.
 
 Cross-platform development is the key to giving users software access across devices and platforms. In the past, it was enough for an app to work on a single platform, but today people expect apps that work across all devices and platforms. To stay relevant, companies will need to be able to provide employees with apps that run on any device—whether desktop, laptop, or mobile—and deliver seamless user experiences anywhere employees choose to work.
 There are several different approaches to cross-platform development, including creating different versions of the same application, with each designed to work on different operating systems, such as Apple and Microsoft. Another popular strategy is to make specific parts of an application abstract in order to allow it to work within different software environments. This is often defined as “platform agnostic”, meaning the application doesn’t support any specific platform.
 Cross-platform development enables companies to create low-cost custom apps that are secure, stable, easy to maintain, and easy to iterate—providing a faster development cycle that frees IT departments from the long timelines of traditional app development projects.
 **## 2.1 Xamarin**
+
 **### Founding Xamarin**
+
 On May 16, 2011, Miguel de Icaza announced on his blog that Mono would be developed and supported by Xamarin, a newly formed company that planned to release a new suite of mobile products. According to de Icaza, at least part of the original Mono team had moved to the new company.
 
 
@@ -54,11 +59,13 @@ The Xamarin company produces an open source software platform by the same name, 
 
 
 **### Xamarin.Forms**
+
 Introduced in Xamarin 3 on May 28, 2014 and allows one to use portable controls subsets that are mapped to native controls of Android, iOS and Windows Phone.
 
 
 
 **## 2.2 Topic Area **
+
 Today most people use mobile devices. Many things can be solved without the need for a computer thanks to mobile applications. 
 At the same time, these applications provide ease of access and save time. In this way, people work with less effort.
 Target group of  our mobile application is to students and to influence their school and social life at the same time.
@@ -66,6 +73,7 @@ Target group of  our mobile application is to students and to influence their sc
 
 
 **# 3.Main Findings**
+
 In the applications made before, we can only comment on the places and offer points or chat only. Our application aims to combine these two features and carry these features into the educational life.
 
 
@@ -74,11 +82,13 @@ In the applications made before, we can only comment on the places and offer poi
 
 
 **# 4. Challenge Areas **
+
 The necessary data are collected and processed. The intended audience is designed to be of sufficient beauty in terms of visuality and ease of use. The locations should be added and presented to the users in an appropriate and trouble-free manner, there should be no interruption in the chat environment and no communication breaks.
 Having sufficient knowledge about the programming languages to be used, necessary researches are carried out and it is aimed to avoid problems at the application level.
 
 
 **# 5. Conclusion**
+
 
   As a result, we will present an application that will be useful for both social and education.
 
@@ -90,6 +100,7 @@ Having sufficient knowledge about the programming languages to be used, necessar
 
 
 **# References**
+
 [1] Cross-platform
 https://www.sapho.com
 
