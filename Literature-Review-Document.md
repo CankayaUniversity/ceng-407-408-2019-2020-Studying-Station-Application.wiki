@@ -9,6 +9,8 @@ Dec 1,2019
 
 
 
+
+
 **Abstract**
 
 It is a platform where people can see suitable environments and collective working areas that they are looking for in order to study. They can actively evaluate these environments thanks to the comments and scores given by people who have been to these environments or have been there at that moment, and can also talk to each other with this platform.It will be available for only students. They must enter their education information like their university,department,and class.Additionally,students can study together the same courses if they want.Thus,more effective studying environment is can be created.
