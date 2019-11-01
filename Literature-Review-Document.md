@@ -1,6 +1,7 @@
 **Studying Station Application**
 
 Barış KAYA, Gözde İLHAN and Yasin Gökçe ŞAHİN
+
 {c1611417, c1611673, c1511210}@student.cankaya.edu.tr
 Department of Computer Engineering , 
 Çankaya University
@@ -54,6 +55,7 @@ On May 16, 2011, Miguel de Icaza announced on his blog that Mono would be develo
 The name Xamarin comes from the name of the Tamarin monkey, replacing the leading T with an X. This is in line with the naming theme used ever since Ximian was started.
 After Xamarin was announced, the future of the project was questioned, since MonoTouch and Mono for Android would now be in direct competition with the existing commercial offerings owned by Attachmate. It was not known at that time how Xamarin would prove they had not illegally used technologies previously developed when they were employed by Novell for the same work.
 In July 2011, however, Novell - now a subsidiary of Attachmate - and Xamarin announced that Novell had granted a perpetual license for Mono, MonoTouch and Mono for Android to Xamarin, which formally and legally took official stewardship of the project.
+
 **### Product development**
 
 In December 2012, Xamarin released Xamarin.Mac, a plugin for the existing MonoDevelop Integrated development environment (IDE), which allows developers to build C#-based applications for the Apple's macOS operating system and package them for publishing via the App Store.
