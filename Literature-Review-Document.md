@@ -40,6 +40,7 @@ Cross-platform development is the ability to build and deliver apps that can run
 Cross-platform development is the key to giving users software access across devices and platforms. In the past, it was enough for an app to work on a single platform, but today people expect apps that work across all devices and platforms. To stay relevant, companies will need to be able to provide employees with apps that run on any device—whether desktop, laptop, or mobile—and deliver seamless user experiences anywhere employees choose to work.
 There are several different approaches to cross-platform development, including creating different versions of the same application, with each designed to work on different operating systems, such as Apple and Microsoft. Another popular strategy is to make specific parts of an application abstract in order to allow it to work within different software environments. This is often defined as “platform agnostic”, meaning the application doesn’t support any specific platform.
 Cross-platform development enables companies to create low-cost custom apps that are secure, stable, easy to maintain, and easy to iterate—providing a faster development cycle that frees IT departments from the long timelines of traditional app development projects.
+
 **## 2.1 Xamarin**
 
 **### Founding Xamarin**
@@ -62,9 +63,7 @@ The Xamarin company produces an open source software platform by the same name, 
 
 Introduced in Xamarin 3 on May 28, 2014 and allows one to use portable controls subsets that are mapped to native controls of Android, iOS and Windows Phone.
 
-
-
-**## 2.2 Topic Area **
+**## 2.2 Topic Area** 
 
 Today most people use mobile devices. Many things can be solved without the need for a computer thanks to mobile applications. 
 At the same time, these applications provide ease of access and save time. In this way, people work with less effort.
