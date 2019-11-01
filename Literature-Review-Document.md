@@ -80,7 +80,8 @@ In the applications made before, we can only comment on the places and offer poi
 
 
 
-**# 4. Challenge Areas **
+**# 4. Challenge Areas**
+
 
 The necessary data are collected and processed. The intended audience is designed to be of sufficient beauty in terms of visuality and ease of use. The locations should be added and presented to the users in an appropriate and trouble-free manner, there should be no interruption in the chat environment and no communication breaks.
 Having sufficient knowledge about the programming languages to be used, necessary researches are carried out and it is aimed to avoid problems at the application level.
