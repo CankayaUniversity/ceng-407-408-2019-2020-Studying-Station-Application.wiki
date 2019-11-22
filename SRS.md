@@ -180,7 +180,7 @@ https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-8
 •	Exit
 
 ****Diagram:****
-                      ![Figure 2 Options Menu Use Case](OptionsUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453043-27018580-0d74-11ea-827b-a32e9dca19ef.jpg
                        
 			 
 				            
@@ -224,7 +224,7 @@ https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-8
 
 
 ****Diagram:****
-![				 Figure 3 Main Page Use Case](MainPageUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453047-2832b280-0d74-11ea-9358-c83054d2bc18.jpg
 			 
 
 ****Brief Description:****
@@ -259,8 +259,7 @@ https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-8
 
 ****Diagram:****
 
-			 
-			![Figure 4 Location Page Use Case](LocationUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453055-29fc7600-0d74-11ea-83c7-20277c6618d5.jpg
 
 ****Brief Description:****
 
@@ -286,7 +285,7 @@ https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-8
 •	Remove Chat
 
 ****Diagram:****
-			 ![Figure 5 Chat Page Use Case](ChatUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453070-308aed80-0d74-11ea-8982-f0d449bb7e11.jpg
 			          	        
 ****Brief Description:****
 
@@ -314,7 +313,7 @@ https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-8
 
 
 ****Diagram:****
-			 ![Figure 6 Course and Department Page Use Case](CourseDepartmentUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453066-2f59c080-0d74-11ea-9784-818c0787ecb3.jpg
 			          	   
 
 
