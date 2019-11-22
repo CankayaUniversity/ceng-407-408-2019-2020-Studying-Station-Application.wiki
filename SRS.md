@@ -2,16 +2,16 @@
 ****ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARMENT****
 
 
-****SOFTWARE REQUIREMENTS SPECIFICATION
+****SOFTWARE REQUIREMENTS SPECIFICATION****
 
-****STUDYING STATION APPLICATION
+****STUDYING STATION APPLICATION****
 
 GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 22.11.2019
 
 
 
-****TABLE OF CONTENTS 
+****TABLE OF CONTENTS****
 1.	INTRODUCTION
 2.	OVERALL DESCRIPTION 
 3.	REQUIREMENTS SPECIFICATION
@@ -132,11 +132,11 @@ In the past, it was enough for an app to work on a single platform, but today pe
 
 ### 2.2.1. Participants 
 
-____2.2.1.1. Participant must be students that they can registered on the application. 
+__2.2.1.1. Participant must be students that they can registered on the application.__
 
-__2.2.1.2. Participant must enter course, university, class and department information.
+__2.2.1.2. Participant must enter course, university, class and department information.__
 
-__ 2.2.1.3. Participant must score the place.
+__ 2.2.1.3. Participant must score the place.__
 
 
 
@@ -144,7 +144,7 @@ __ 2.2.1.3. Participant must score the place.
 
 ### 3.2.1  Profile Management Use Case 
 
-****Use Case:
+****Use Case:****
 
 •	Sign In
 
@@ -152,16 +152,16 @@ __ 2.2.1.3. Participant must score the place.
 
 •	Exit
 
-****Diagram:
+****Diagram:****
 			 ![Figure 1 Profile Management Use Case](ProfileUseCase.jpg)
 				    
-****Brief Description:
+****Brief Description:****
   In Profile Management diagram (Figure 1) explains the basic operations which is related to entering system of participant. Participants are able to use the following function: Exit. Participants can also use the Login function and Sign Up functions.
 
 
 
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
 1.	Participant shall login to the system using e-mail address and password.
 
@@ -177,7 +177,7 @@ __ 2.2.1.3. Participant must score the place.
 
 ### 3.2.2  Options Menu Use Case 
 
-****Use Case:
+****Use Case:****
 
 •	Settings
 
@@ -187,16 +187,16 @@ __ 2.2.1.3. Participant must score the place.
 
 •	Exit
 
-****Diagram:  
+****Diagram:****
                       ![Figure 2 Options Menu Use Case](OptionsUseCase.jpg)
                        
 			 
 				            
-****Brief Description:
+****Brief Description:****
 
   In Options Menu diagram (Figure 2) explains the basic operations which is related to Options Menu. Participants are able to use the following function: Exit. Participants can also use the Settings function, Add Media function and Edit information.
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
 1.	Participant can use and select settings and then change application settings.
 
@@ -214,7 +214,7 @@ __ 2.2.1.3. Participant must score the place.
 
 ### 3.2.3  Main Page Use Case 
 
-****Use Case:
+****Use Case:****
 •	Options
 
 •	Chats Page
@@ -231,15 +231,15 @@ __ 2.2.1.3. Participant must score the place.
 
 
 
-****Diagram:
+****Diagram:****
 ![				 Figure 3 Main Page Use Case](MainPageUseCase.jpg)
 			 
 
-****Brief Description:
+****Brief Description:****
 
   In Main Page diagram (Figure 3) explains the basic operations which is related to Main Menu. Participants are able to use the following function: Options, Chats Page, Location Page, Start Chat, Course and Department Page and Show profile functions.
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
 1.	Participant can use and select options and go to the options page.
 
@@ -256,9 +256,9 @@ __ 2.2.1.3. Participant must score the place.
      6.     Participant can select show profile function and go to the selected other user profile page.
 
 
-### 3.2.4  Location Page Use Case 
+### 3.2.4  Location Page Use Case
 
-****Use Case:
+****Use Case:****
 
 •	Add Location
 
@@ -268,16 +268,16 @@ __ 2.2.1.3. Participant must score the place.
 
 •	Score Place
 
-****Diagram:
+****Diagram:****
 
 			 
 			![Figure 4 Location Page Use Case](LocationUseCase.jpg)
 
-****Brief Description:
+****Brief Description:****
 
   In Location Page diagram (Figure 4) explains the basic operations which is related to Location menu . Participants are able to use the following function: Add location can also use the Remove location function, Change location function and give score with score place function.
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
 1.	Participant can use Add location and with this function immediately adding current location.
 
@@ -290,20 +290,20 @@ __ 2.2.1.3. Participant must score the place.
 
 ### 3.2.5  Chat Page Use Case 
 
-****Use Case:
+****Use Case:****
 
 •	Continue Chat
 
 •	Remove Chat
 
-****Diagram:
+****Diagram:****
 			 ![Figure 5 Chat Page Use Case](ChatUseCase.jpg)
 			          	        
-****Brief Description:
+****Brief Description:****
 
   In Chat Page diagram (Figure 5) explains the basic operations which is related to Chat page. Participants are able to use the following function: Continue Chat function and Remove Chat functions.
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
 1.	Participant can use Continue chat and with this function continue chatting with a previously chat user.
 
@@ -312,7 +312,7 @@ __ 2.2.1.3. Participant must score the place.
 
 ### 3.2.6  Course and Department Page Use Case 
 
-****Use Case:
+****Use Case:****
 
 •	Add Department
 
@@ -324,12 +324,12 @@ __ 2.2.1.3. Participant must score the place.
 
 
 
-****Diagram:
+****Diagram:****
 			 ![Figure 6 Course and Department Page Use Case](CourseDepartmentUseCase.jpg)
 			          	   
 
 
-****Brief Description:
+****Brief Description:****
 
   In Course and Department Page diagram (Figure 6) explains the basic operations which is related to Course and Department Page. Participants are able to use the following function: Add department, Add Course, Change and Delete functions.
 
@@ -337,7 +337,7 @@ __ 2.2.1.3. Participant must score the place.
 
 
 
-****Initial Step by Step Description:
+****Initial Step by Step Description:****
 
     1.  The participant can use the add department function and add which department he / she is  currently studying in his / her school.
 
