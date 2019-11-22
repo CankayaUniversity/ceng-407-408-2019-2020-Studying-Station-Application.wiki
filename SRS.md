@@ -1,12 +1,12 @@
 
-ÇANKAYA UNIVERSITY
-FACULTY OF ENGINEERING
-COMPUTER ENGINEERING DEPARMENT
+****ÇANKAYA UNIVERSITY
+****FACULTY OF ENGINEERING
+****COMPUTER ENGINEERING DEPARMENT
 
 
-SOFTWARE REQUIREMENTS SPECIFICATION
+****SOFTWARE REQUIREMENTS SPECIFICATION
 
-STUDYING STATION APPLICATION
+****STUDYING STATION APPLICATION
 
 GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 22.11.2019
@@ -49,13 +49,17 @@ TABLE OF CONTENTS
 
 
 
-1.	INTRODUCTION
-1.1 PURPOSE
+# 1.	INTRODUCTION
+## 1.1 PURPOSE
        It is a platform where people can see suitable environments and collective working areas that they are looking for in order to study. They can actively score these environments thanks to the comments and scores given by people who have been to these environments or have been there at that moment, and can also talk to each other with this platform. It will be available for only students. They must enter their education information like their university, department, and class. Additionally, students can study together the same courses if they want. Thus, more effective studying environment is can be created.
-1.2 SCOPE OF PROJECT
+
+## 1.2 SCOPE OF PROJECT
+
        To decide this project idea, it must be more efficient and find out sense of work for university students. From the moment students start university, they can meet and socialize with new people and at the same time we aim to find suitable working environment and suitable study places where they can work This application also provides a chat environment that allows students to communicate with each other interactively. Thanks to this environment, they can talk to each other, determine where they will work together, make comments and ratings about these places and make other users who use the application have an idea. When designing this mobile application, it is aimed that the application will work on all operating systems. So this application will be cross-platform. As a result, the main target is that students do not need to be in the same school or get to know each other when they talk or exchange ideas.
+
        Today most people use mobile devices. Many things can be solved without the need for a computer thanks to mobile applications. At the same time, these applications provide ease of access and save time. In this way, people work with less effort. Target group of our mobile application is to students and to influence their school and social life at the same time.
         In the applications made before, we can only comment on the places and offer points or chat only. Our application aims to combine these two features and carry these features into the educational life.
+
        As a result, we will present an application that will be useful for both social and education.
 
 
