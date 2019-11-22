@@ -18,6 +18,10 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 4.	REFERENCES
 
 
+
+
+
+
 # 1.	INTRODUCTION
 ## 1.1 PURPOSE
        It is a platform where people can see suitable environments and collective working areas that they are looking for in order to study. They can actively score these environments thanks to the comments and scores given by people who have been to these environments or have been there at that moment, and can also talk to each other with this platform. It will be available for only students. They must enter their education information like their university, department, and class. Additionally, students can study together the same courses if they want. Thus, more effective studying environment is can be created.
@@ -35,7 +39,8 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 
 
 
-1.3 REFERENCES
+## 1.3 REFERENCES
+
      [1]Cross-platform https://www.sapho.com
 
      [2]Xamarin https://dotnet.microsoft.com https://www.toptal.com 
@@ -47,49 +52,55 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 
 
 
-1.4 OVERVIEW OF THE DOCUMENT 
+## 1.4 OVERVIEW OF THE DOCUMENT 
+
 The second part of the document describes functionalities of the Studying Station Application. This application provides to comment on the places and offer points or chat. Our application aims to combine these two features and carry these features into the educational life.
 
        
-2.	OVERALL DESCRIPTION
-2.1 Product Perspective
+# 2.	OVERALL DESCRIPTION
+## 2.1 Product Perspective
+
          The chat section is important for students to communicate easily with each other. Students will strengthen their social aspects while at the same time providing a convenient environment in which to study. And so they make new colleagues. Chat section has three options, continue chat, remove chat and select chat. If the students want to chat, they can enter the “Select Chat’’ and then decide to chat partner. When the students keep going on a chat they used ‘’Continue Chats” options. If the students don’t want to chat somebody, they can select the ‘’Remove Chat’’.
+
           The location section provides us with effective and brief information about the environments to be studied. In this way, they will know both the noise level and the quality of the service. They will also be able to view the study areas on the map so that students can find them easily. Our support with the map will save them time.  It will be an effective application since it makes the study more social and it will make it easier for students to share information. Location section has four options, add location, remove location, change location and score place.If there is an suitable environment, students can add this location.The environment is not suitable like noisy or not appropriate for studying,this place can remove or change.When the students want to see environments’ score and comment, they can see score of place that it scored before by students.
 
 
 
-2.1.1 Development Methodology
+## 2.1.1 Development Methodology
+
 For developing the project, we have planned to use Scrum which is an agile software
 development methodology. Scrum is incremental and iterative. In scrum, main work is
 divided into sprints which should be completed within a certain period of time which could.
 Over time, many projects started to fail due to problems such as the projects becoming larger and more complex, but the users could not see the big picture and did not fully meet their requirements, the rapid changes in technology and the rapid change of requirements and the inability to integrate it into our project. Thus, managing the project process became an important issue and the “Agile Software Development Manifesto ‘’ is occurred.
+
 What is this Agile Software Development Manifesto? Rather than process, it is based on individuals being more interactive, responding to the software rather than comprehensive documentation, collaboration with the user rather than contract bargaining, rather than sticking to a plan. Thus, changing requirements became acceptable even in the final phase of the project, shorter notifications reduced error margin and the running software was presented to the user, the owner and the software developers worked together throughout the process, providing information exchange because it was based on face-to-face communication.
 
 What is Scrum? Scrum; Agile is one of the project management methodologies. Used to manage complex software processes. In doing so, it breaks the whole; it follows a repetitive method. It ensures the achievement of the target through regular feedback and planning. In this sense, it has a need oriented and flexible structure. As it is shaped according to the needs of the user, it provides structuring according to the feedback of the users. Communication and teamwork are very important. Therefore, we aimed to use scrum. Scrum is based on 3 basic principles;
 Transparency; The progress of the project, problems, developments should be visible to everyone.
 Check; The progress of the project is checked regularly.
 Adaptation; The project should be able to adapt to any changes that may be made.
+
 Cross-platform development is the ability to build and deliver apps that can run across multiple device platforms, such as iOS, Android, and the Universal Windows Platform. Beyond mobile, it is the process of creating software, applications, or services that can run on more than one platform or operating system.
 Cross-platform development is the key to giving users software access across devices and platforms. In the past, it was enough for an app to work on a single platform, but today people expect apps that work across all devices and platforms. To stay relevant, companies will need to be able to provide employees with apps that run on any device—whether desktop, laptop, or mobile—and deliver seamless user experiences anywhere employees choose to work. There are several different approaches to cross-platform development, including creating different versions of the same application, with each designed to work on different operating systems, such as Apple and Microsoft. Another popular strategy is to make specific parts of an application abstract in order to allow it to work within different software environments. This is often defined as “platform agnostic”, meaning the application doesn’t support any specific platform. Cross-platform development enables companies to create low-cost custom apps that are secure, stable, easy to maintain, and easy to iterate—providing a faster development cycle that frees IT departments from the long timelines of traditional app development projects.
 
-2.2 User Characteristic
-2.2.1. Participants 
-2.2.1.1. Participant must be students that they can registered on the application. 
-2.2.1.2. Participant must enter course, university, class and department information.
- 2.2.1.3. Participant must score the place.
+## 2.2 User Characteristic
+
+### 2.2.1. Participants 
+
+__2.2.1.1. Participant must be students that they can registered on the application. 
+
+__2.2.1.2. Participant must enter course, university, class and department information.
+
+__ 2.2.1.3. Participant must score the place.
 
 
 
+## 3.2  Functional Requirements
 
+### 3.2.1  Profile Management Use Case 
 
+****Use Case:
 
-
-
-
-
-3.2  Functional Requirements
-3.2.1  Profile Management Use Case 
-Use Case:
 •	Sign In
 •	Sign Up
 •	Exit
