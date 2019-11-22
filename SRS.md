@@ -42,14 +42,12 @@ make comments and ratings about these places and make other users who use the ap
  When designing this mobile application, it is aimed that the application will work on all operating systems.
  So this application will be cross-platform. As a result, the main target is that students do not need to
  be in the same school or get to know each other when they talk or exchange ideas.
-
        Today most people use mobile devices. Many things can be solved without the need for a computer 
 thanks to mobile applications. At the same time, these applications provide ease of access and save time.
  In this way, people work with less effort. Target group of our mobile application is to students and to
  influence their school and social life at the same time.
         In the applications made before, we can only comment on the places and offer points or chat only.
  Our application aims to combine these two features and carry these features into the educational life.
-
        As a result, we will present an application that will be useful for both social and education.
 
 
@@ -70,23 +68,19 @@ thanks to mobile applications. At the same time, these applications provide ease
 
 
 ## 1.4 OVERVIEW OF THE DOCUMENT 
-
 The second part of the document describes functionalities of the Studying Station Application. 
 This application provides to comment on the places and offer points or chat. Our application aims to combine 
 these two features and carry these features into the educational life.
 
        
 # 2.	OVERALL DESCRIPTION
-
 ## 2.1 Product Perspective
-
          The chat section is important for students to communicate easily with each other. 
 Students will strengthen their social aspects while at the same time providing a convenient environment
  in which to study. And so they make new colleagues. Chat section has three options, continue chat,
  remove chat and select chat. If the students want to chat, they can enter the “Select Chat’’ and then 
 decide to chat partner. When the students keep going on a chat they used ‘’Continue Chats” options.
  If the students don’t want to chat somebody, they can select the ‘’Remove Chat’’.
-
           The location section provides us with effective and brief information about 
 the environments to be studied. In this way, they will know both the noise level and the quality of the service.
  They will also be able to view the study areas on the map so that students can find them easily.
@@ -96,10 +90,7 @@ has four options, add location, remove location, change location and score place
 this place can remove or change.When the students want to see environments’ score and comment,
 they can see score of place that it scored before by students.
 
-
-
 ## 2.1.1 Development Methodology
-
 For developing the project, we have planned to use Scrum which is an agile software
 development methodology. Scrum is incremental and iterative. In scrum, main work is
 divided into sprints which should be completed within a certain period of time which could.
@@ -136,7 +127,7 @@ __2.2.1.1. Participant must be students that they can registered on the applicat
 
 __2.2.1.2. Participant must enter course, university, class and department information.__
 
-__ 2.2.1.3. Participant must score the place.__
+__2.2.1.3. Participant must score the place.__
 
 
 
