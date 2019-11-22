@@ -11,40 +11,11 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 ****TABLE OF CONTENTS 
 1.	INTRODUCTION
 2.	OVERALL DESCRIPTION 
 3.	REQUIREMENTS SPECIFICATION
 4.	REFERENCES
-
-
-
-
-
-
-
-	
-
-
-
-
-
-
-
-
-
-
 
 
 # 1.	INTRODUCTION
@@ -66,9 +37,13 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 
 1.3 REFERENCES
      [1]Cross-platform https://www.sapho.com
+
      [2]Xamarin https://dotnet.microsoft.com https://www.toptal.com 
+
      https://en.wikipedia.org
+
      [3]Mobile Application https://www.techopedia.com
+
 
 
 
