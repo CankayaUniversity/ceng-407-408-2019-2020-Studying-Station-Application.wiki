@@ -26,7 +26,7 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 # 1.	INTRODUCTION
 
 ## 1.1 PURPOSE
-   It is a platform where people can see suitable environments and collective working areas that
+It is a platform where people can see suitable environments and collective working areas that
 they are looking for in order to study. They can actively score these environments thanks to the comments
 and scores given by people who have been to these environments or have been there at that moment, and can
 also talk to each other with this platform. It will be available for only students. They must enter their 
@@ -34,7 +34,7 @@ education information like their university, department, and class. Additionally
 the same courses if they want. Thus, more effective studying environment is can be created.
 
 ## 1.2 SCOPE OF PROJECT
-     To decide this project idea, it must be more efficient and find out sense of work for university students.
+To decide this project idea, it must be more efficient and find out sense of work for university students.
  From the moment students start university, they can meet and socialize with new people and at the same time 
 we aim to find suitable working environment and suitable study places where they can work This application 
 also provides a chat environment that allows students to communicate with each other interactively.
@@ -76,7 +76,7 @@ these two features and carry these features into the educational life.
        
 # 2.	OVERALL DESCRIPTION
 ## 2.1 Product Perspective
-         The chat section is important for students to communicate easily with each other. 
+ The chat section is important for students to communicate easily with each other. 
 Students will strengthen their social aspects while at the same time providing a convenient environment
  in which to study. And so they make new colleagues. Chat section has three options, continue chat,
  remove chat and select chat. If the students want to chat, they can enter the “Select Chat’’ and then 
@@ -155,17 +155,17 @@ __2.2.1.3. Participant must score the place.__
 
 ****Initial Step by Step Description:****
 
-1.	Participant shall login to the system using e-mail address and password.
+1.Participant shall login to the system using e-mail address and password.
 
-1.2. If the password is invalid for the participant e-mai address, participant should re-login.
+1.2.If the password is invalid for the participant e-mai address, participant should re-login.
 
-    2.   Participants can open the app and create a new record
+2.Participants can open the app and create a new record
 
-           2.1. Fill in registration information
+2.1.Fill in registration information
 
-                   2.1.1. If records are already exist change information and should re-sign up. 
+2.1.1. If records are already exist change information and should re-sign up. 
 
-    3.   Participants can exit from the system. 
+3. Participants can exit from the system. 
 
 ### 3.2.2  Options Menu Use Case 
 
