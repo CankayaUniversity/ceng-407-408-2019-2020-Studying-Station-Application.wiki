@@ -34,7 +34,7 @@ education information like their university, department, and class. Additionally
 the same courses if they want. Thus, more effective studying environment is can be created.
 
 ## 1.2 SCOPE OF PROJECT
-       To decide this project idea, it must be more efficient and find out sense of work for university students.
+     To decide this project idea, it must be more efficient and find out sense of work for university students.
  From the moment students start university, they can meet and socialize with new people and at the same time 
 we aim to find suitable working environment and suitable study places where they can work This application 
 also provides a chat environment that allows students to communicate with each other interactively.
@@ -345,3 +345,13 @@ __2.2.1.3. Participant must score the place.__
 
 
 
+
+***
+
+***
+
+***
+
+***
+
+***
