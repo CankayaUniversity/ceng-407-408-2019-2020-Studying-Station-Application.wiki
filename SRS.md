@@ -145,7 +145,7 @@ __2.2.1.3. Participant must score the place.__
 •	Exit
 
 ****Diagram:****
-			 ![Figure 1 Profile Management Use Case](ProfileUseCase.jpg)
+https://user-images.githubusercontent.com/49075817/69453038-236dfe80-0d74-11ea-87b5-8527c73aff11.jpg
 				    
 ****Brief Description:****
   In Profile Management diagram (Figure 1) explains the basic operations which is related to entering system of participant. Participants are able to use the following function: Exit. Participants can also use the Login function and Sign Up functions.
