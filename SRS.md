@@ -23,6 +23,7 @@ GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
 
 
 # 1.	INTRODUCTION
+
 ## 1.1 PURPOSE
        It is a platform where people can see suitable environments and collective working areas that they are
  looking for in order to study. They can actively score these environments thanks to the comments and scores 
@@ -32,7 +33,6 @@ information like their university, department, and class. Additionally, students
 the same courses if they want. Thus, more effective studying environment is can be created.
 
 ## 1.2 SCOPE OF PROJECT
-
        To decide this project idea, it must be more efficient and find out sense of work for university students.
  From the moment students start university, they can meet and socialize with new people and at the same time 
 we aim to find suitable working environment and suitable study places where they can work This application 
