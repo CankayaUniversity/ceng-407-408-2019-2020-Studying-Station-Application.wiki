@@ -245,8 +245,6 @@ __2.2.1.3. Participant must score the place.__
 
      5.    Course and Department Page function leads to this page.
      6.     Participant can select show profile function and go to the selected other user profile page.
-
-
 ### 3.2.4  Location Page Use Case
 
 ****Use Case:****
