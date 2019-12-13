@@ -42,14 +42,14 @@ It is responsible for connections between other systems such as Location and Pla
 
 ### ****2.2.1 Profile Management****
 
-**** Summary: ****
+****Summary:****
 This system is used by users. Users can login, register, and update personal information and exit from the system. In addition to this, each users can delete their own account.
 
-**** Actor:**** Users
+****Actor:**** Users
 
-### Precondition: Users must run the program.
+****Precondition:**** Users must run the program.
 
-### Basic Sequence: 
+****Basic Sequence:**** 
 
 1.User must register if s/he doesn’t have an account.
  
@@ -61,17 +61,17 @@ This system is used by users. Users can login, register, and update personal inf
 
 5.User can exit from the system by selecting exit button.
  
-### Exception: Database connection can be failed.
+****Exception:**** Database connection can be failed.
  
-### Post Conditions: None
+****Post Conditions:**** None
 
-### Priority: Medium
+****Priority:**** Medium
 
-###**** 2.2.2 Options Menu
+### ****2.2.2 Options Menu****
 
-### Summary: Users can add media, update information (editing) and open settings.
+****Summary:**** Users can add media, update information (editing) and open settings.
  
-### Actor: Students (Users)
+****Actor:**** Students (Users)
 
 ### Precondition: Users must be logged in and selected options button.
 
