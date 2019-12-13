@@ -29,7 +29,6 @@ __Figure-1 Work Plan__
 
 Our weekly work program is divided into research and documentation parts. This work plan shows the work intervals and what subjects each person in the team will do research on. At the same time, the time intervals are in weeks, and these week intervals are scheduled according to the required documentation. Each sprint should be completed within the specified time intervals in work plan and has unique tasks.
 After completing researching and release at the end of each sprint, if there are any tasks which are not completed, we used the period from the next week until this sprint was over.
-
 ##2.1 CLASS DIAGRAM
 
 https://user-images.githubusercontent.com/49075817/70797707-1615c400-1db6-11ea-9bcc-100151dd3346.jpg
@@ -41,6 +40,7 @@ It is responsible for connections between other systems such as Location and Pla
 ## 2.2 Architecture Design 
 
 ###**** 2.2.1 Profile Management 
+
 **** Summary: This system is used by users. Users can login, register, and update personal information and exit from the system. In addition to this, each users can delete their own account.
 
 ### Actor: Users
@@ -120,7 +120,6 @@ It is responsible for connections between other systems such as Location and Pla
 ### Post Conditions: None 
 
 ### Priority: High
-
 ###**** 2.2.4 Chats Menu
 
 ### Summary: Users can access previous conversations and start new conversations with other users.
@@ -148,7 +147,6 @@ It is responsible for connections between other systems such as Location and Pla
 ### Post Conditions: None 
 
 ### Priority: High
-
 ###**** 2.2.5 Activity Titles Menu
 
 ### Summary: Users can specify the event topic and view the event time and address.
