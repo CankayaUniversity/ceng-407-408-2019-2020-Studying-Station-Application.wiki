@@ -73,9 +73,9 @@ This system is used by users. Users can login, register, and update personal inf
  
 ****Actor:**** Students (Users)
 
-### Precondition: Users must be logged in and selected options button.
+****Precondition:**** Users must be logged in and selected options button.
 
-### Basic Sequence:
+****Basic Sequence:****
  
 1.Users selects options button.
  
@@ -89,21 +89,21 @@ This system is used by users. Users can login, register, and update personal inf
 
 6.Users can exit from the system by selection exit button. 
 
-### Exception: None 
+****Exception:**** None 
 
-### Post Conditions: None 
+****Post Conditions:**** None 
 
-### Priority: Medium
+****Priority:**** Medium
 
-###**** 2.2.3 Location and Places Menu****
+### ****2.2.3 Location and Places Menu****
 
-### Summary: Users can add current location and give score any location in this option.
+****Summary:**** Users can add current location and give score any location in this option.
 
-### Actor: Students (Users)
+****Actor:**** Students (Users)
 
-### Precondition: Users must be logged in and select location menu.
+****Precondition:**** Users must be logged in and select location menu.
 
-### Basic Sequence: 
+****Basic Sequence:****
 
 1.Users selects Location and Places button.
 
@@ -117,20 +117,20 @@ This system is used by users. Users can login, register, and update personal inf
 
 6.Users can back to the main menu by selection exit button. 
 
-### Exception: Maps Connection  
+****Exception:**** Maps Connection  
 
-### Post Conditions: None 
+****Post Conditions:**** None 
 
-### Priority: High
-###**** 2.2.4 Chats Menu
+****Priority:**** High
+### ****2.2.4 Chats Menu****
 
-### Summary: Users can access previous conversations and start new conversations with other users.
+****Summary:**** Users can access previous conversations and start new conversations with other users.
 
-### Actor: Students (Users)
+****Actor:**** Students (Users)
 
-### Precondition: Users must be logged in and select Chats Options.
+****Precondition:**** Users must be logged in and select Chats Options.
 
-### Basic Sequence: 
+****Basic Sequence:**** 
 
 1.Users selects Chats button.
 
@@ -144,20 +144,21 @@ This system is used by users. Users can login, register, and update personal inf
 
 6.Users can back to the main menu by selection exit button. 
 
-### Exception:  FireBase Setup and Connection 
+****Exception:****  FireBase Setup and Connection 
 
-### Post Conditions: None 
+****Post Conditions:**** None 
 
-### Priority: High
-###**** 2.2.5 Activity Titles Menu
+****Priority:**** High
 
-### Summary: Users can specify the event topic and view the event time and address.
+### ****2.2.5 Activity Titles Menu****
 
-### Actor: Students (Users)
+****Summary:**** Users can specify the event topic and view the event time and address.
 
-### Precondition: Users must be logged in and select Activities Options.
+****Actor:**** Students (Users)
 
-### Basic Sequence: 
+****Precondition:**** Users must be logged in and select Activities Options.
+
+****Basic Sequence:**** 
 
 1.Users selects Activities button.
 
@@ -169,18 +170,18 @@ This system is used by users. Users can login, register, and update personal inf
 
 5.Users can back to the main menu by selection exit button. 
 
-### Exception:  Database Connection
+****Exception:****  Database Connection
 
-### Post Conditions: None 
+****Post Conditions:**** None 
 
-### Priority: High
+****Priority:**** High
 
 ## 2.3 ACTIVITY DIAGRAM
 
 
 https://user-images.githubusercontent.com/49075817/70797688-12823d00-1db6-11ea-8f7c-99d7989da07f.jpg
 
-__Figure-3 Activity Diagram
+__Figure-3 Activity Diagram__
 
 Figure 3 shows how to start application processes in our activity diagram. Users must be registered to use the application. The user must register to start using the application. Those who are registered should log into the application. Mail address and password must be entered correctly. Place and chat interface is initialized on the topics chosen by the user.
 
@@ -188,11 +189,11 @@ Figure 3 shows how to start application processes in our activity diagram. Users
 
 In this application, there are two main components of the system which have their own sub-systems. Firstly and most important is graphical user interface design. This design has many sub systems. Secondly environment design. This environment design part about maps for location and places in our application.
 
-##**** 3.1. Graphical User Interface (GUI) Design
+## ****3.1 Graphical User Interface (GUI) Design****
 
 GUI design is responsible for interaction between the users and the system. There are six sub-systems in this design which are Login Page, Main Page, Location Page, Course-Department(Activity Page), Chat Page and Options Page. Login Page is a start page, user can register, login and exit from the system. Secondly, the user login is redirected to the main page after successful. With the main page loading, the user can switch from this page to the options page, chat page, location and places page and finally to the activity page. If the user select Options page then change and add media, editing information finally change settings, update profile. User select Location and places page then user can add current location, remove and change location, finally giving score of these places. User select chat page then user start chat other users and provide previous conversation. Finally course and activity page users add activity titles then add date and location for this title in this page.
 
-##**** 3.2Environment Design
+## ****3.2 Environment Design****
 
 Environment Design is responsible for managing environment which the user interacts with. This environment design includes maps and the user can make instant location sharing with these maps. In addition, these maps can make comments about the places registered with the environmental design and can rate these places. The maps in this environmental design generally focus on places for education and study purposes. The reason is for the purpose of the application.
 
