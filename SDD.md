@@ -25,7 +25,7 @@ We planned to use Scrum, an agile software development methodology, to manage th
 
 https://user-images.githubusercontent.com/49075817/70797703-14e49700-1db6-11ea-935a-c6d12e4389d3.png
 
-__Figure-1 Work Plan
+__Figure-1 Work Plan__
 
 Our weekly work program is divided into research and documentation parts. This work plan shows the work intervals and what subjects each person in the team will do research on. At the same time, the time intervals are in weeks, and these week intervals are scheduled according to the required documentation. Each sprint should be completed within the specified time intervals in work plan and has unique tasks.
 After completing researching and release at the end of each sprint, if there are any tasks which are not completed, we used the period from the next week until this sprint was over.
