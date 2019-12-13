@@ -8,7 +8,7 @@
 ##  TABLE OF CONTENTS
 ## INTRODUCTION ………………………………………………………… 3
 ## ARCHITECTURE DESIGN …………………………………………… 4
-## DESIGN ……………………………………………………………………… 13
+## DESIGN ………………………………………………………………………13
 ## REFERENCES ……………………………………………………………… 15
 # 1.	INTRODUCTION
 ## 1.1 PURPOSE
