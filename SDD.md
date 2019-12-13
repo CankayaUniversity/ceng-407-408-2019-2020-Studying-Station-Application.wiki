@@ -31,13 +31,13 @@ Our weekly work program is divided into research and documentation parts. This w
 After completing researching and release at the end of each sprint, if there are any tasks which are not completed, we used the period from the next week until this sprint was over.
 
 ##2.1 CLASS DIAGRAM
+
 https://user-images.githubusercontent.com/49075817/70797707-1615c400-1db6-11ea-9bcc-100151dd3346.jpg
 
 __Figure-2 Class Diagram
 
 Figure 2 shows information about connections between the systems within the mobile application.Students Class is the main system, which contains other systems.
 It is responsible for connections between other systems such as Location and Places and Chats.User class represents all the users who use the application. Chat Class provides to connection between the users and also chat each other. Location and Places Class represent that allows users to instantly share locations and rate and comment on added locations. Session Manager Class represents in which users and user information is temporarily held and saved, as well as category numbers of activity titles. Activity Title Class of activity headers that users create as a result of the connection between users.
-
 ## 2.2 Architecture Design 
 
 ###**** 2.2.1 Profile Management 
