@@ -20,7 +20,7 @@ In the applications made before, we can only comment on the places and offer poi
 As a result, we will present an application that will be useful for both social and education.
 ## Motivation 
 We are a group of senior students in computer engineering department who are interested in cross platform mobile application. The aim of our cross-platform is to save time and labor. At the same time, today's technology is advancing in this direction, and we, as computer engineers, have to keep up with this technology. When writing this application we chose Xamarin cross platform programming language. And we did the necessary C # research. We chose Xamarin because they are constantly innovating in this field and they have enough technology in terms of the opportunities they provide us.
-# 2.ARCHITECTURE DESIGN
+# 2. ARCHITECTURE DESIGN
 We planned to use Scrum, an agile software development methodology, to manage the project. For each iteration, the fast run time must be equal because scrum is an agile development method. Our project team should have a daily meeting every morning which should be maximum 15 minute. Scrum has three main roles which are product owner, scrum master and development team. Product owner is the person who delivers the requirements, scrum master is the person who manages the development team again for this project are the students in our project. The development team is the group of developers working on the project according to the program, that is, the students in our graduation project. The scrum method for this project has several advantages and disadvantages for us, but the advantages are greater for our limited time in this project, so it is more useful.
 
 https://user-images.githubusercontent.com/49075817/70797703-14e49700-1db6-11ea-935a-c6d12e4389d3.png
@@ -29,7 +29,7 @@ __Figure-1 Work Plan__
 
 Our weekly work program is divided into research and documentation parts. This work plan shows the work intervals and what subjects each person in the team will do research on. At the same time, the time intervals are in weeks, and these week intervals are scheduled according to the required documentation. Each sprint should be completed within the specified time intervals in work plan and has unique tasks.
 After completing researching and release at the end of each sprint, if there are any tasks which are not completed, we used the period from the next week until this sprint was over.
-##2.1 CLASS DIAGRAM
+## 2.1 CLASS DIAGRAM
 
 https://user-images.githubusercontent.com/49075817/70797707-1615c400-1db6-11ea-9bcc-100151dd3346.jpg
 
@@ -39,7 +39,7 @@ Figure 2 shows information about connections between the systems within the mobi
 It is responsible for connections between other systems such as Location and Places and Chats.User class represents all the users who use the application. Chat Class provides to connection between the users and also chat each other. Location and Places Class represent that allows users to instantly share locations and rate and comment on added locations. Session Manager Class represents in which users and user information is temporarily held and saved, as well as category numbers of activity titles. Activity Title Class of activity headers that users create as a result of the connection between users.
 ## 2.2 Architecture Design 
 
-###**** 2.2.1 Profile Management 
+###**** 2.2.1 Profile Management****###  
 
 **** Summary: This system is used by users. Users can login, register, and update personal information and exit from the system. In addition to this, each users can delete their own account.
 
