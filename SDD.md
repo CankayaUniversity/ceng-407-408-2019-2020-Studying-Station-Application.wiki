@@ -39,9 +39,10 @@ Figure 2 shows information about connections between the systems within the mobi
 It is responsible for connections between other systems such as Location and Places and Chats.User class represents all the users who use the application. Chat Class provides to connection between the users and also chat each other. Location and Places Class represent that allows users to instantly share locations and rate and comment on added locations. Session Manager Class represents in which users and user information is temporarily held and saved, as well as category numbers of activity titles. Activity Title Class of activity headers that users create as a result of the connection between users.
 ## 2.2 Architecture Design 
 
-###****2.2.1 Profile Management
+###**** 2.2.1 Profile Management
 
-**** Summary: This system is used by users. Users can login, register, and update personal information and exit from the system. In addition to this, each users can delete their own account.
+**** Summary:
+This system is used by users. Users can login, register, and update personal information and exit from the system. In addition to this, each users can delete their own account.
 
 ### Actor: Users
 
