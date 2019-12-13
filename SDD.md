@@ -20,13 +20,15 @@ In the applications made before, we can only comment on the places and offer poi
 As a result, we will present an application that will be useful for both social and education.
 ## Motivation 
 We are a group of senior students in computer engineering department who are interested in cross platform mobile application. The aim of our cross-platform is to save time and labor. At the same time, today's technology is advancing in this direction, and we, as computer engineers, have to keep up with this technology. When writing this application we chose Xamarin cross platform programming language. And we did the necessary C # research. We chose Xamarin because they are constantly innovating in this field and they have enough technology in terms of the opportunities they provide us.
-2.# ARCHITECTURE DESIGN
+2.#ARCHITECTURE DESIGN
 We planned to use Scrum, an agile software development methodology, to manage the project. For each iteration, the fast run time must be equal because scrum is an agile development method. Our project team should have a daily meeting every morning which should be maximum 15 minute. Scrum has three main roles which are product owner, scrum master and development team. Product owner is the person who delivers the requirements, scrum master is the person who manages the development team again for this project are the students in our project. The development team is the group of developers working on the project according to the program, that is, the students in our graduation project. The scrum method for this project has several advantages and disadvantages for us, but the advantages are greater for our limited time in this project, so it is more useful.
+
 https://user-images.githubusercontent.com/49075817/70797703-14e49700-1db6-11ea-935a-c6d12e4389d3.png
 Figure-1 Work Plan 
 Our weekly work program is divided into research and documentation parts. This work plan shows the work intervals and what subjects each person in the team will do research on. At the same time, the time intervals are in weeks, and these week intervals are scheduled according to the required documentation. Each sprint should be completed within the specified time intervals in work plan and has unique tasks.
 After completing researching and release at the end of each sprint, if there are any tasks which are not completed, we used the period from the next week until this sprint was over. 
-## 2.1 CLASS DIAGRAM 
+## 2.1CLASS DIAGRAM
+
 https://user-images.githubusercontent.com/49075817/70797707-1615c400-1db6-11ea-9bcc-100151dd3346.jpg
 Figure-2 Class Diagram
 Figure 2 shows information about connections between the systems within the mobile application.Students Class is the main system, which contains other systems.
@@ -101,6 +103,7 @@ This system is used by users. Users can login, register, and update personal inf
 ###Post Conditions: None 
 ###Priority: High
 ##2.3ACTIVITY DIAGRAM
+
 https://user-images.githubusercontent.com/49075817/70797688-12823d00-1db6-11ea-8f7c-99d7989da07f.jpg
 __Figure-3 Activity Diagram
 Figure 3 shows how to start application processes in our activity diagram. Users must be registered to use the application. The user must register to start using the application. Those who are registered should log into the application. Mail address and password must be entered correctly. Place and chat interface is initialized on the topics chosen by the user.
