@@ -1,10 +1,10 @@
 # ÇANKAYA UNIVERSITY
-##  FACULTY OF ENGINEERING
-##  COMPUTER ENGINEERING DEPARMENT
-### ****SOFTWARE DESIGN DOCUMENT****
-###  STUDYING STATION APPLICATION
-### GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
-### 13.12.2019
+# FACULTY OF ENGINEERING
+# COMPUTER ENGINEERING DEPARMENT
+## ****SOFTWARE DESIGN DOCUMENT****
+## STUDYING STATION APPLICATION
+## GÖZDE İLHAN, YASİN GÖKÇE ŞAHİN, BARIŞ KAYA
+## 13.12.2019
 ### TABLE OF CONTENTS
 ### INTRODUCTION ………………………………………………………… 3
 ### ARCHITECTURE DESIGN …………………………………………… 4
@@ -38,7 +38,7 @@ __Figure-2 Class Diagram__
 
 Figure 2 shows information about connections between the systems within the mobile application.Students Class is the main system, which contains other systems.
 It is responsible for connections between other systems such as Location and Places and Chats.User class represents all the users who use the application. Chat Class provides to connection between the users and also chat each other. Location and Places Class represent that allows users to instantly share locations and rate and comment on added locations. Session Manager Class represents in which users and user information is temporarily held and saved, as well as category numbers of activity titles. Activity Title Class of activity headers that users create as a result of the connection between users.
-## 2.2 Architecture Design 
+## 2.2 ARCHITECTURE DESIGN 
 
 ### ****2.2.1 Profile Management****
 
@@ -185,7 +185,7 @@ __Figure-3 Activity Diagram__
 
 Figure 3 shows how to start application processes in our activity diagram. Users must be registered to use the application. The user must register to start using the application. Those who are registered should log into the application. Mail address and password must be entered correctly. Place and chat interface is initialized on the topics chosen by the user.
 
-#3. DESIGN
+# 3.DESIGN
 
 In this application, there are two main components of the system which have their own sub-systems. Firstly and most important is graphical user interface design. This design has many sub systems. Secondly environment design. This environment design part about maps for location and places in our application.
 
