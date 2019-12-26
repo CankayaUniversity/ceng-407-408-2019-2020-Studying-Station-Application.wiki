@@ -1,1 +1,1 @@
-[ssapp](https://c1511210.wixsite.com/ssapp)
+[Studying Station](https://c1511210.wixsite.com/ssapp)
