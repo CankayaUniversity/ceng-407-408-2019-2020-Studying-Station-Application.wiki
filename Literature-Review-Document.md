@@ -28,7 +28,7 @@ It is a platform where people can see suitable environments and collective worki
 
 
 
-**# 1.Introduction**
+**# 1.Introduction
 
 To decide this project idea,it must be more efficient and find out sense of work  for university students. From the moment students start university, they can meet and socialize with new people and at the same time we aim to find suitable working environment and suitable study places where they can work
 This application also provides a chat environment that allows students to communicate with each other interactively. Thanks to this environment, they can talk to each other, determine where they will work together, make comments and ratings about these places and make other users who use the application have an idea. When designing this mobile application, it is aimed that the application will work on all operating systems. So this application will be cross-platform. As a result, the main target is that students do not need to be in the same school or get to know each other when they talk or exchange ideas.
