@@ -40,35 +40,39 @@ This application also provides a chat environment that allows students to commun
 
 **# 2.CrossPlatform and Xamarin**
 
-Cross-platform development is the ability to build and deliver apps that can run across multiple device platforms, such as iOS, Android, and the Universal Windows Platform. Beyond mobile, it is the process of creating software, applications, or services that can run on more than one platform or operating system.
+Cross platform is used to create and present applications that can work on multiple multi-device platforms such as iOS, Android and Windows Platform. It is a form of creating software, applications or services that can run on a desktop platform or operating system as well as mobile devices.
 
-Cross-platform development is the key to giving users software access across devices and platforms. In the past, it was enough for an app to work on a single platform, but today people expect apps that work across all devices and platforms. To stay relevant, companies will need to be able to provide employees with apps that run on any device—whether desktop, laptop, or mobile—and deliver seamless user experiences anywhere employees choose to work.
-There are several different approaches to cross-platform development, including creating different versions of the same application, with each designed to work on different operating systems, such as Apple and Microsoft. Another popular strategy is to make specific parts of an application abstract in order to allow it to work within different software environments. This is often defined as “platform agnostic”, meaning the application doesn’t support any specific platform.
-Cross-platform development enables companies to create low-cost custom apps that are secure, stable, easy to maintain, and easy to iterate—providing a faster development cycle that frees IT departments from the long timelines of traditional app development projects.
+Users need a hint for software access between devices and platforms. Cross-platform development also enables this. In the past, an application was sufficient to run on a single platform. With the development of technology, applications running on all devices and platforms are expected and preferred today. Relevant companies should be able to offer employees applications that run on desktop, laptop or mobile devices. With these applications, employees are expected to offer seamless user experiences on the platform of their choice.
+There are a few dissimilar approaches to cross-platform development, including creating different versions of the same application, each designed to run on different operating systems like Apple and Microsoft. Another common strategy is to create certain parts of the application so that it can run in different software environments. This is often described as "platform agnostic", meaning the application does not support any platform.
+Cross-platform development enables companies to create secure, stable, easy-to-maintain and easy-to-repeat low-cost custom applications, providing a faster development cycle that saves IT departments from the long timelines of traditional application development projects.
+
 
 **## 2.1 Xamarin**
 
-**### Founding Xamarin**
+**### The Birth Story of Xamarin **
 
-On May 16, 2011, Miguel de Icaza announced on his blog that Mono would be developed and supported by Xamarin, a newly formed company that planned to release a new suite of mobile products. According to de Icaza, at least part of the original Mono team had moved to the new company.
+Miguel de Icaza planned a new mobile building for xamarin on May 16, 2011. He stated that it would be developed and supported by the newly established mono company product package on the company's blog. According to De Icaza, some of his mono team had begun working in the newly established company.
 
 
-The name Xamarin comes from the name of the Tamarin monkey, replacing the leading T with an X. This is in line with the naming theme used ever since Ximian was started.
-After Xamarin was announced, the future of the project was questioned, since MonoTouch and Mono for Android would now be in direct competition with the existing commercial offerings owned by Attachmate. It was not known at that time how Xamarin would prove they had not illegally used technologies previously developed when they were employed by Novell for the same work.
-In July 2011, however, Novell - now a subsidiary of Attachmate - and Xamarin announced that Novell had granted a perpetual license for Mono, MonoTouch and Mono for Android to Xamarin, which formally and legally took official stewardship of the project.
+The name Xamarin comes from the name of the Tamarin monkey and replaces the leading T with X. This is in line with the naming theme used since the birth of Xamarin.
+After the birth of Xamarin has been announced, Xamarin's future commercial dimension has been questioned, as MonoTouch and Mono for Android will now be in direct competition with the current trade offers that Attachmate has. It was not known how to prove that he did not illegally use the technologies previously developed by Novell, since he did the same work with Xamarin at the time.
+However, in July 2011, Novell and Xamarin, now a subsidiary of Attachmate, announced that Novell granted Xamarin a permanent license and undertook the official management of the project for Mono, MonoTouch and Mono for Android.
+After the birth of Xamarin has been announced, Xamarin's future commercial dimension has been questioned, as MonoTouch and Mono for Android will now be in direct competition with the current trade offers that Attachmate has. It was not known how to prove that he did not illegally use the technologies previously developed by Novell, since he did the same work with Xamarin at the time.
+However, in July 2011, Novell and Xamarin, now a subsidiary of Attachmate, announced that Novell granted Xamarin a permanent license and undertook the official management of the project for Mono, MonoTouch and Mono for Android.
+After the birth of Xamarin has been announced, Xamarin's future commercial dimension has been questioned, as MonoTouch and Mono for Android will now be in direct competition with the current trade offers that Attachmate has. It was not known how to prove that he did not illegally use the technologies previously developed by Novell, since he did the same work with Xamarin at the time.
+However, in July 2011, Novell and Xamarin, now a subsidiary of Attachmate, announced that Novell granted Xamarin a permanent license and undertook the official management of the project for Mono, MonoTouch and Mono for Android.
+
 
 **### Product development**
 
-In December 2012, Xamarin released Xamarin.Mac, a plugin for the existing MonoDevelop Integrated development environment (IDE), which allows developers to build C#-based applications for the Apple's macOS operating system and package them for publishing via the App Store.
-In February 2013, Xamarin announced the release of Xamarin 2.0. The release included two main components: Xamarin Studio, a re-branding of its open-source IDE Monodevelop; and integration with Visual Studio, Microsoft's IDE for the .NET Framework, allowing Visual Studio to be used for creating applications for Android, iOS and Windows.
-The Xamarin company produces an open source software platform by the same name, and Xamarin 2.0 was released in February 2013. Xamarin extends the .NET developer platform with tools and libraries specifically for building apps for Android, iOS, tvOS, watchOS, macOS, and Windows primarily with C# in Visual Studio. Developers can re-use their existing C# code, and share significant code across device platforms. Several well-known companies including 3M, AT&T, and HP have used the platform to create their apps. Xamarin integrates with Visual Studio, Microsoft's IDE for the .NET Framework, and subsequently is available for use by macOS users through Visual Studio for Mac. Xamarin also released a component store to integrate backend systems, 3rd party libraries, cloud services and UI controls directly into mobile apps.
-
+It is a software company founded in San Francisco by android and mono touch engineers to develop cross-platform applications by Microsoft's common language (CLI) .NET is used as the common language.
+Xamarin Studio rebranding open source IDE Monodevelop and Visual Studio's integration with Microsoft's .NET Framework for IDE allowed Visual Studio to develop applications for Android. For Windows, Android and iOS.
 
 
 
 **### Xamarin.Forms**
 
-Introduced in Xamarin 3 on May 28, 2014 and allows one to use portable controls subsets that are mapped to native controls of Android, iOS and Windows Phone.
+It was introduced on Xamarin 3 on May 28, 2014 and allows you to use portable controls and subclasses that match Android, iOS, Windows Phone and desktop embedded controls.
 
 **## 2.2 Topic Area** 
 
