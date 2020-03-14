@@ -1,0 +1,1 @@
+https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Studying-Station-Application/issues/5#issue-581163440
