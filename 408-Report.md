@@ -1,7 +1,7 @@
 # ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT 
  
-**Project Report **
-**Version 1 **
+**Project Report**
+**Version 1
 
 **CENG 407 **
 **Innovative System Design and Development I **
