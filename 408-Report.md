@@ -25,7 +25,7 @@ _YASİN GÖKÇE ŞAHİN 201511210_
 
 
  
-_Advisor: Prof. Dr. Hayri SEVER_
+**_Advisor: Prof. Dr. Hayri SEVER_**
 
 
 
@@ -128,34 +128,34 @@ DESIGN
 
 3.2. Environment Design	
 
-4. REFERENCES
-     TEST PLAN DOCUMENT
-     6.1 Introduction……………………………………………………………………………………………………………………………….
-              6.1.1 Version Control……………………………………………………………………………………………………………….
-	6.1.2 Overview…………………………………………………………………………………………………………………………
-	6.1.3 Scope……………………………………………………………………………………………………………………………….
-     6.2 Features to be Tested…………………………………………………………………………………………………………………
-	6.2.1 Graphical User Interface(GUI)………………………………………………………………………………………….
-       6.3 Item Pass/Fail Criteria ………………………………………………………………………………………………………………
-       6.4 References……………………………………………………………………………………………………………………………....
-       6.5 Test Design Specifications………………………………………………………………………………………………………..
-       6.6 Detailed Test Cases…………………………………………………………………………………………………………………..
-7 Test Results ………………………………………………………………………………………………………………………………………
-       7.1 Individual Test Results …………………………………………………………………………………………………………….
-       7.2 Summary of Test Results………………………………………………………………………………………………………….
-      7.4 Known Problems……………………………………………………………………………………………………………………….
-       7.5 Conclusion……………………………………………………………………………………………………………………………….
-8 Conclusions………………………………………………………………………………………………………………………………………
-References…………………………………………………………………………………………………………………………………………
+
+     4.TEST PLAN DOCUMENT
+     4.1 Introduction
+              4.1.1 Version Control
+	4.1.2 Overview
+	4.1.3 Scope
+     4.2 Features to be Tested
+	4.2.1 Graphical User Interface(GUI)
+       4.3 Item Pass/Fail Criteria 
+       4.4 References
+       4.5 Test Design Specifications
+       4.6 Detailed Test Cases
+?.7 Test Results 
+       7.1 Individual Test Results
+       7.2 Summary of Test Results
+      7.4 Known Problems
+       7.5 Conclusion
+8 Conclusions
+References
 
 
-**ABSTRACT **
+**ABSTRACT**
 
 It is a platform where people can see the appropriate environments and collective workplaces they are looking for. Thanks to the comments and points given by the people present or present in these environments, they can actively rate these environments and talk to each other through this platform. 
  
  
  
-**INRODUCTION **
+**INRODUCTION**
 
 This study was carried out within the scope of the graduation project of Cankaya University Computer Engineering Department. The main purpose of the study is to provide benefit to the students by showing our programming skills. We have put forward the idea of this project based on the difficulties we face in our student life. The program will save students time and share information. You now have a common goal with students you do not know. To understand the course and to pass with good grades.
 
