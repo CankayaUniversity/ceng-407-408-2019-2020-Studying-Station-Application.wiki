@@ -284,7 +284,7 @@ _2.4.1.1._ Participant must be students that they can registered on the applicat
  
 _2.4.1.2._ Participant must enter course, university, class and department information.
 
-_ 2.4.1.3._ Participant must score the place.
+_2.4.1.3._ Participant must score the place.
 
 ## 3.2  Functional Requirements
 
@@ -622,7 +622,7 @@ _Actor:_ Users
 
 _Precondition:_ Users must run the program.
 
-** Basic Sequence:**
+**Basic Sequence:**
 
 1. User must register if s/he doesnâ€™t have an account. 
 
@@ -638,7 +638,7 @@ _Precondition:_ Users must run the program.
 
 **Post Conditions:** None
 
-** Priority:** Medium
+**Priority:** Medium
 
 ### 2.2.2 Options Menu 
 
@@ -696,7 +696,7 @@ _Precondition:_ Users must run the program.
 
 **Priority**: High
 
-### 2.2.2 Chats Menu
+### 2.2.3 Chats Menu
 
 **Summary:** Users can access previous conversations and start new conversations with other users.
 
@@ -726,7 +726,7 @@ _Precondition:_ Users must run the program.
 
 
 
-### 2.2.2 Activity Titles Menu
+### 2.2.4 Activity Titles Menu
 
 **Summary:** Users can specify the event topic and view the event time and address.
 
@@ -874,7 +874,7 @@ LG.ST.02-----------3.2------------------H---------------Choose Student Button,â€
 
 Create Event (CE)
 
-Subfeatures to be tested
+**Subfeatures to be tested**
 
 Admin (AU.AD)---Create Event or join 
 
@@ -894,7 +894,7 @@ Here list all the related test cases for this feature.
 
 **LG.AD.01**
 
-**TC_ID	**
+**TC_ID**
 
 **LG.AD.01**
 
