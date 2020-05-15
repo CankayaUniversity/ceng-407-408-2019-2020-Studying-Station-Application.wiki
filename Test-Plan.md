@@ -1,49 +1,48 @@
 # TEST PLAN
-**INTRODUCTION**
-Version Control
 
-Version No
-	Description of Changes	Date
+## INTRODUCTION
 
-1.0	First Version	May 7, 2020
+**Version Control**
 
-2.0	Second Version	May 15,2020
+**Version No**----------**Description of Changes Date**
 
-Overview
+1.0	First Version----------	May 7, 2020
+
+2.0	Second Version---------	May 15,2020
+
+**Overview**
 
 The use case of Studying Station Application users namely registered and admin had been controlled in SRS document will be tested.
 
-Scope
+**Scope**
 
 This document corresponds to the test plan, test design specifications, and test scenarios test plan of usage scenarios.
 
-Terminology
+**Terminology**----------**AcronymDefinition**
 
-Acronym	Definition
-GUI	Graphical User Interface(GUI)
+GUI ----------Graphical User Interface(GUI)
 	
 
 
-FEATURES TO BE TESTED
+## FEATURES TO BE TESTED
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
-Graphical User Interface (GUI)
+**Graphical User Interface (GUI)**
 
-Crate Event 
-
-
+**Crate Event**
 
 
-FEATURES NOT TO BE TESTED
 
--Add Location 
 
-ITEM PASS/FAIL CRITERIA
 
-Exit Criteria
+## ITEM PASS/FAIL CRITERIA
 
-Describe under what conditions the testing of the product is considered successful.  Some examples are:
+**Exit Criteria**
+
+Describe under what conditions the testing of the product is considered successful.
+
+  Some examples are:
 
 •	100% of the test cases are executed
 
@@ -53,32 +52,30 @@ Describe under what conditions the testing of the product is considered successf
 
 
 
-REFERENCES
+**REFERENCES**
 
 [1] 	Group16_SRS_V2.0, May 7, 2020 
  
-TEST DESIGN SPECIFICATIONS
+## TEST DESIGN SPECIFICATIONS
 
-Graphical User Interface (GUI)
+**Graphical User Interface (GUI)**
 
-Subfeatures to be tested
+**Subfeatures to be tested**
 
-Admin (GUI.ADLG)
+_Admin (GUI.ADLG)_
 
-Student (GUI.STLG)
+_Student (GUI.STLG)_
 
 
-
-Test Cases
+**Test Cases**
 
 Here list all the related test cases for this feature
 
-TC ID	
-Requirements	Priority	Scenario Description
+**TC ID**--------**Requirements**---------**Priority**--------**Scenario Description**
 
-LG.AD.01	3.1.	H	 Choose Admin Button, operations will be displayed.
+LG.AD.01-----------3.1.-----------------H---------------Choose Admin Button, operations will be displayed.
 
-LG.ST.02	3.2	H	Choose Student Button,…
+LG.ST.02-----------3.2------------------H---------------Choose Student Button,…
 …			
 
 Create Event (CE)
@@ -87,80 +84,83 @@ Subfeatures to be tested
 
 Admin (AU.AD)---Create Event or join 
 
-Describe in 1-2 sentence this subfeature.
+
 
 Student (AU.ST)------ Chat or choose place or give feedback 
 
-Describe in 1-2 sentence this subfeature.
 
 
 
-Test Cases
+
+**Test Cases**
 
 Here list all the related test cases for this feature.
 
-Detailed Test Cases
+### Detailed Test Cases
 
-LG.AD.01
+**LG.AD.01**
 
-TC_ID	LG.AD.01
+**TC_ID	**
 
-Purpose	Enter a valid admin user id and password
+**LG.AD.01**
 
-Requirements	3.1
+**Purpose**-------------Enter a valid admin user id and password
 
-Priority	High.
+**Requirements**--------3.1
 
-Estimated Time Needed	1 Minutes
+**Priority**------------High.
 
-Dependency	Add User test cases should pass
+**Estimated Time Needed**-------------1 Minutes
 
-Setup	An admin user should be created.
+**Dependency**-------------------Add User test cases should pass
 
-Procedure		
-                [A01] Go to login page.
+**Setup**------------------------An admin user should be created.
 
-		[A02] Enter a valid admin user id.
+**Procedure**		
 
-		[A03] Enter the valid password for this user
+-------------------[A01] Go to login page.
 
-		[A04] Click on the “Login” button.
+-------------------[A02] Enter a valid admin user id.
 
-		[V01] Observe that the login is successful and the admin page appears
+-------------------[A03] Enter the valid password for this user
 
-				-
-Cleanup	Logout
+-------------------[A04] Click on the “Login” button.
 
-LG.ST.01
+-------------------[V01] Observe that the login is successful and the admin page appears
+				
+----------------------Cleanup-------Logout
+
+**LG.ST.01**
 
 
-TC_ID	LG.ST.01
+**TC_ID**
+	
+**LG.ST.01**
 
-Purpose	Enter a valid student user email and password
+**Purpose**--------------Enter a valid student user email and password
 
-Requirements	3.1
+**Requirements**---------3.1
 
-Priority	High.
+**Priority**-------------High.
 
-Estimated Time Needed	1 Minutes
+**Estimated Time Needed**-------1 Minutes
 
-Dependency	Add User test cases should pass
+**Dependency**----------Add User test cases should pass
 
-Setup	An student user should be created.
+**Setup**---------------An student user should be created.
 
-Procedure
-	 	
-                [A01] Go to login page.
+**Procedure**
+		
+----------------[A01] Go to login page.
 
-		[A02] Enter a valid student email.
+----------------[A02] Enter a valid student email.
 
-		[A03] Enter the valid password for this user
+----------------[A03] Enter the valid password for this user
 
-		[A04]Enter the college information
+----------------[A04]Enter the college information
 
-		[A05] Click on the “Sign Up” button.
+----------------[A05] Click on the “Sign Up” button.
 
-		[V01] Observe that the login is successful and the events page appears	
-
-Cleanup	Logout
-
+----------------[V01] Observe that the login is successful and the events page appears
+	
+-----------------Cleanup--------Logout
