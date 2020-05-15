@@ -1,18 +1,18 @@
 # ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT 
  
 **Project Report**
-**Version 1
+**Version 1**
 
-**CENG 407 **
-**Innovative System Design and Development I **
+**CENG 407**
+**Innovative System Design and Development I**
  
-**P201916 **
-**STUDYING STATION APPLICATION **
+**P201916**
+**STUDYING STATION APPLICATION**
  
 _BARIŞ KAYA 201611417_
  
-_GÖZDE İLHAN 201611673 _
+_GÖZDE İLHAN 201611673_
 
-_YASİN GÖKÇE ŞAHİN 201511210 _
+_YASİN GÖKÇE ŞAHİN 201511210_
  
-_Advisor: Prof. Dr. Hayri SEVER _
+_Advisor: Prof. Dr. Hayri SEVER_
