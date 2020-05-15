@@ -4,7 +4,7 @@
 **Version 2**
 
 **CENG 408**
-**Innovative System Design and Development I**
+**Innovative System Design and Development II**
  
 **P201916**
 **STUDYING STATION APPLICATION**
