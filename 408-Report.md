@@ -798,7 +798,7 @@ Environment Design is responsible for managing environment which the user intera
 
 **Version Control**
 
-Version No----------Description of Changes	Date
+**Version No**----------**Description of Changes Date**
 
 1.0	First Version----------	May 7, 2020
 
@@ -812,13 +812,13 @@ The use case of Studying Station Application users namely registered and admin h
 
 This document corresponds to the test plan, test design specifications, and test scenarios test plan of usage scenarios.
 
-Terminology----------AcronymDefinition
+**Terminology**----------**AcronymDefinition**
 
-GUI	    ----------Graphical User Interface(GUI)
+GUI ----------Graphical User Interface(GUI)
 	
 
 
-##FEATURES TO BE TESTED
+## FEATURES TO BE TESTED
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
@@ -841,6 +841,7 @@ Describe under what conditions the testing of the product is considered successf
 •	100% of the test cases are executed
 
 •	94% of the test cases passed
+
 •	All High and Medium Priority test cases passed
 
 
@@ -864,7 +865,7 @@ _Student (GUI.STLG)_
 
 Here list all the related test cases for this feature
 
-TC ID----------Requirements----------Priority----------Scenario Description
+**TC ID**--------**Requirements**---------**Priority**--------**Scenario Description**
 
 LG.AD.01-----------3.1.-----------------H---------------Choose Admin Button, operations will be displayed.
 
@@ -893,23 +894,23 @@ Here list all the related test cases for this feature.
 
 **LG.AD.01**
 
-TC_ID	
+**TC_ID	**
 
-LG.AD.01
+**LG.AD.01**
 
-Purpose-------------Enter a valid admin user id and password
+**Purpose**-------------Enter a valid admin user id and password
 
-Requirements--------3.1
+**Requirements**--------3.1
 
-Priority------------High.
+**Priority**------------High.
 
-Estimated Time Needed-------------1 Minutes
+**Estimated Time Needed**-------------1 Minutes
 
-Dependency-------------------Add User test cases should pass
+**Dependency**-------------------Add User test cases should pass
 
-Setup------------------------An admin user should be created.
+**Setup**------------------------An admin user should be created.
 
-Procedure		
+**Procedure**		
 
 -------------------[A01] Go to login page.
 
@@ -926,23 +927,23 @@ Procedure
 **LG.ST.01**
 
 
-TC_ID
+**TC_ID**
 	
-LG.ST.01
+**LG.ST.01**
 
-Purpose--------------Enter a valid student user email and password
+**Purpose**--------------Enter a valid student user email and password
 
-Requirements---------3.1
+**Requirements**---------3.1
 
-Priority-------------High.
+**Priority**-------------High.
 
-Estimated Time Needed-------1 Minutes
+**Estimated Time Needed**-------1 Minutes
 
-Dependency------------------Add User test cases should pass
+**Dependency**----------Add User test cases should pass
 
-Setup-----------------------An student user should be created.
+**Setup**---------------An student user should be created.
 
-Procedure
+**Procedure**
 		
 ----------------[A01] Go to login page.
 
