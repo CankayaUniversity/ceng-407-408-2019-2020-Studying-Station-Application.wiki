@@ -263,7 +263,7 @@ Over time, many projects started to fail due to problems such as the projects be
 What is this Agile Software Development Manifesto? Rather than process, it is based on individuals being more interactive, responding to the software rather than comprehensive documentation, collaboration with the user rather than contract bargaining, rather than sticking to a plan. Thus, changing requirements became acceptable even in the final phase of the project, shorter notifications reduced error margin and the running software was presented to the user, the owner and the software developers worked together throughout the process, providing information exchange because it was based on face-to-face communication. 
 
 
-**What is Scrum? **
+**What is Scrum?**
 
 Scrum; Agile is one of the project management methodologies. Used to manage complex software processes. In doing so, it breaks the whole; it follows a repetitive method. It ensures the achievement of the target through regular feedback and planning. In this sense, it has a need oriented and flexible structure. As it is shaped according to the needs of the user, it provides structuring according to the feedback of the users. Communication and teamwork are very important. Therefore, we aimed to use scrum. Scrum is based on 3 basic principles; 
 Transparency; The progress of the project, problems, developments should be visible to everyone. 
@@ -311,7 +311,7 @@ _ 2.4.1.3._ Participant must score the place.
  In Profile Management diagram (Figure 1) explains the basic operations which is related to entering system of participant. Participants are able to use the following function: Exit. Participants can also use the Login function and Sign Up functions.
 
 
-Initial Step by Step Description:
+**Initial Step by Step Description:**
 
 1.	Participant shall login to the system using e-mail address and password.
 
@@ -572,7 +572,7 @@ Initial Step by Step Description:
        As a result, we will present an application that will be useful for both social and education.
 
 
-**Motivation **
+**Motivation**
 
 We are a group of senior students in computer engineering department who are interested in cross platform mobile application. The aim of our cross-platform is to save time and labor. At the same time, today's technology is advancing in this direction, and we, as computer engineers, have to keep up with this technology. When writing this application we chose Xamarin cross platform programming language. And we did the necessary C # research. We chose Xamarin because they are constantly innovating in this field and they have enough technology in terms of the opportunities they provide us.
 
@@ -622,7 +622,7 @@ _Actor:_ Users
 
 _Precondition:_ Users must run the program.
 
-** Basic Sequence: **
+** Basic Sequence:**
 
 1. User must register if s/he doesn’t have an account. 
 
@@ -648,7 +648,7 @@ _Precondition:_ Users must run the program.
 
 **Precondition:** Users must be logged in and selected options button.
 
-**Basic Sequence: **
+**Basic Sequence:**
 
 1.  Users selects options button. 
 
@@ -674,9 +674,9 @@ _Precondition:_ Users must run the program.
 
 **Actor:** Students (Users)
 
-**Precondition: ** Users must be logged in and select location menu.
+**Precondition:** Users must be logged in and select location menu.
 
- ** Basic Sequence: **
+ ** Basic Sequence:**
 
 1.  Users selects Location and Places button.
 
@@ -704,7 +704,7 @@ _Precondition:_ Users must run the program.
 
 **Precondition**: Users must be logged in and select Chats Options.
 
-**Basic Sequence: **
+**Basic Sequence:**
 
 1.  Users selects Chats button.
 
@@ -734,7 +734,7 @@ _Precondition:_ Users must run the program.
 
 **Precondition:** Users must be logged in and select Activities Options.
 
-**Basic Sequence: **
+**Basic Sequence:**
 
 1.  Users selects Activities button.
 
@@ -824,7 +824,7 @@ This section lists and gives a brief description of all the major features to be
 
 **Graphical User Interface (GUI)**
 
-**Crate Event **
+**Crate Event**
 
 
 
@@ -866,9 +866,9 @@ Here list all the related test cases for this feature
 
 TC ID----------Requirements----------Priority----------Scenario Description
 
-LG.AD.01	3.1.	H	 Choose Admin Button, operations will be displayed.
+LG.AD.01-----------3.1.-----------------H---------------Choose Admin Button, operations will be displayed.
 
-LG.ST.02	3.2	H	Choose Student Button,…
+LG.ST.02-----------3.2------------------H---------------Choose Student Button,…
 …			
 
 Create Event (CE)
