@@ -100,7 +100,7 @@ Here list all the related test cases for this feature.
 
 **LG.AD.01**
 
-**TC_ID	**
+**TC_ID**
 
 **LG.AD.01**
 
