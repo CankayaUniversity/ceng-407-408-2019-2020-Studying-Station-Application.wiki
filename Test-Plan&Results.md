@@ -23,6 +23,37 @@ This document corresponds to the test plan, test design specifications, and test
 GUI ----------Graphical User Interface(GUI)
 	
 
+VERSION 1 : 
+ -The code written was debugged. 
+
+- Pages, page transitions and content were tested. 
+
+- Also pages and GUI were tested. 
+
+- Deployed with Android emulators. 
+
+- Current Location option was removed. 
+
+ 
+  
+VERSION 2 : 
+
+- Firebase Realtime Database was used. 
+
+- Database, methods adapted to Realtime frontend.  
+
+- Database and codes are harmonized. 
+
+- Data transitions and Data binding were provided. 
+
+
+
+
+
+
+
+
+
 
 ## FEATURES TO BE TESTED
 
@@ -80,7 +111,7 @@ LG.ST.02-----------3.2------------------H---------------Choose Student Button,â€
 
 Create Event (CE)
 
-Subfeatures to be tested
+**Subfeatures to be tested**
 
 Admin (AU.AD)---Create Event or join 
 
@@ -164,3 +195,80 @@ Here list all the related test cases for this feature.
 ----------------[V01] Observe that the login is successful and the events page appears
 	
 -----------------Cleanup--------Logout
+
+## RESULTS and CHANGES 
+
+The project was developed with Xamarin. 
+
+SQLite was originally used as the database for our project. But since it was more effective, it started to use Firebase.
+ 
+There are 4 tables in overview, These are : 
+
+USER :   
+
+Firebase Email Authentication 
+
+ Firebase Storage 
+
+ Email Addreses are unique. 
+
+PHOTO : 
+
+ To add a Profile Photo,URL. 
+
+EVENT : 
+
+ Date is taken according to event id.
+ 
+CHAT : 
+
+ Users login and open a room. 
+
+ Via Realtime, everyone can chat. 
+
+ 
+SETTINGS AND FEEDBACK  : 
+
+Set the name, surname, college name, and department of Users. 
+
+Comments and Rating. 
+
+
+
+
+
+
+
+
+
+# 5. REFERENCES
+
+[1] Cross-platform
+
+ https://www.sapho.com
+
+[2] Xamarin
+
+ https://dotnet.microsoft.com https://www.toptal.com 
+
+ https://en.wikipedia.org
+
+[3] Mobile Application 
+
+https://www.techopedia.com
+
+[4]Graphical User Interface 
+
+https://docs.microsoft.com/tr-tr/xamarin/xamarin-forms/user-interface/
+
+
+
+
+
+
+
+
+
+
+
+
